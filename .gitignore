@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Your PDFs and the index built from their text stay on your computer
+pdfs/*
+!pdfs/moonleaf_notes.pdf
+chroma_db/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
